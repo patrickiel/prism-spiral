@@ -1,0 +1,5 @@
+build/
+renders/
+themes/
+dist/
+*.wav
