@@ -14,12 +14,14 @@ Add harmonies, shimmer and detune, or send your sound into endless rising and fa
 
 </div>
 
-<!--
-  DEMO VIDEO: edit this file on github.com and drag the video file onto this spot.
-  GitHub uploads it and inserts a link (https://github.com/user-attachments/assets/...).
-  Keep that link on its own line, then delete the placeholder line below.
--->
-<p align="center"><b>🎬 Demo video coming soon</b></p>
+<p align="center">
+  <img src="docs/screenshot.png" width="520" alt="Prism Spiral: the pedal with its six knobs, MAGIC and ACTIVATE footswitches, and the expression pedal">
+</p>
+
+<p align="center">
+  <img src="docs/screenshot-advanced.png" alt="Prism Spiral with the Advanced panel open: pitch range, mix, tone, tracking, lo-fi, magic loop and output settings">
+  <br><sub>With the Advanced panel open</sub>
+</p>
 
 ## Download
 
