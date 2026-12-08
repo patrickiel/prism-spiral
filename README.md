@@ -19,8 +19,8 @@ Add harmonies, shimmer and detune, or send your sound into endless rising and fa
 </p>
 
 <p align="center">
-  <img src="docs/screenshot-advanced.png" alt="Prism Spiral with the Advanced panel open: pitch range, mix, tone, tracking, lo-fi, magic loop and output settings">
-  <br><sub>With the Advanced panel open</sub>
+  <img src="docs/screenshot-advanced.png" alt="The Advanced panel: pitch range, mix, tone, tracking, lo-fi, magic loop and output settings">
+  <br><sub>The Advanced panel</sub>
 </p>
 
 ## Download
