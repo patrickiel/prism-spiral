@@ -5,6 +5,8 @@ version's section, and that section becomes the GitHub release notes.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-08
+
 ### Added
 - First release: polyphonic-style pitch shifter with Primary and Secondary (octave) voices,
   Tracking, Tone, and the Magic feedback loop and Magic switch.
