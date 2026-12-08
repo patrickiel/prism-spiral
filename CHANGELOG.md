@@ -20,3 +20,9 @@ version's section, and that section becomes the GitHub release notes.
 - Resizable window (75%–200%) that keeps the pedal's proportions and remembers its size.
 - Presets: eight factory presets and your own, saved as files. Step through them with the
   arrows under ADVANCED or pick from the list; a `*` shows the sound has changed since.
+- Advanced panel: fine-tune what's behind the knobs — pitch range, voice levels, tone range,
+  tracking, lo-fi, the Magic loop and the output limiter. Your settings are saved with the
+  session, can be made your default, and can be exported or imported as a file. An A/B switch
+  lets you compare against the factory sound. The window grows to fit the panel and keeps the
+  pedal's proportions.
+- The Pitch knob and expression pedal labels follow the pitch range you set in the Advanced panel.
